@@ -1,5 +1,5 @@
 # Modeling with Blender (part 2) - March 12, 2018
-I made another model on blender, this time it was a champagne glass. However, I put a reference picture in the background to try something different. 
+I made another model on blender, this time it was a champagne glass. However, this time I put a reference picture in the background to try something different. 
 It was a bit annoying at first since I don't have a mouse to use so if I moved my perspective slightly off then the reference image would disappear. But the model turned out really nice, I was a little impressed at how good it looks. 
 
 ![](https://github.com/mari-rmrz/3D-Modeling-VR/blob/master/images/champagne_glass.png)
