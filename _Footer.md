@@ -1,1 +1,1 @@
-Mariangel Ramirez    |    Journal Entry #1
+Mariangel Ramirez    |    Journal 
