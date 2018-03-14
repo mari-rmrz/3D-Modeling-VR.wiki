@@ -6,5 +6,5 @@ I took a little break to play with Unity and to "clean up" my assets after trans
 
 [Gif from Unity]
 
-Funny enough, this simple scene took me an hour to make because I didn't realize that the way I had my objects on the scene was not the proper way. I think the way I had the object as a child to something that Unity didn't know so the physics that I added to the objects in the scene wasn't being applied. After realizing that mistake I was so happy. It was such as simple thing that I felt dumb from getting stuck on it longer than 5 minutes.
+Funny enough, this simple scene took me an hour to make because I didn't realize that the way I had my objects on the scene was not the proper way. I think the way I had the object as a child to something that Unity didn't know so the physics properties weren't being applied. I made each asset its own entity, as a parent, and the physics worked perfectly after that. Once I realized my mistake I was so happy that I figured it out on my own. It was such as simple thing that I felt dumb from getting stuck on it longer than 5 minutes.
 I'm glad I took some time to play with Unity though. Problem solving that test project was frustrating but I find it fun as well. 
