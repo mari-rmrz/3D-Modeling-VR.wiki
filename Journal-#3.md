@@ -1,6 +1,6 @@
 # Bring it on Unity! - March 12, 2018
 
-I took a little break to play with Unity and to "clean up" my assets after transferring them to Unity. By cleaning up I mean deleting the extra bits that I added to my 3D models from Blender that Unity doesn't recognize. After that, I just set up a basic scene to test how my models behave and to remember how to set up the proper properties. 
+I took a little break to play with Unity and to "clean up" my assets after transferring them to Unity. By cleaning up I mean deleting the extra bits that I added to my 3D models from Blender that Unity doesn't recognize. After that, I just set up a basic scene to test how my models behave and to practice with how to set up the proper physics behaviour. 
 
 ![](https://im.ezgif.com/tmp/ezgif-1-7e3139ad15.gif) 
 
