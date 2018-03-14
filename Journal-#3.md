@@ -6,4 +6,5 @@ I took a little time yesterday to "clean up" my assets after transferring them t
 
 [Gif from Unity]
 
-Funny enough, this simple scene took me an hour to make because I didn't realize that the way I had my objects on the scene was not the proper way. I think the way I had the object as a child to something that Unity didn't know so the property wasn't being applied.
+Funny enough, this simple scene took me an hour to make because I didn't realize that the way I had my objects on the scene was not the proper way. I think the way I had the object as a child to something that Unity didn't know so the physics that I added to the objects in the scene wasn't being applied. After realizing that mistake I was so happy. It was such as simple thing that I felt dumb from getting stuck on it longer than 5 minutes.
+I'm glad I took some time to play with Unity though. Problem solving that test project was frustrating but I find it fun as well. 
