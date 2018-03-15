@@ -10,7 +10,8 @@ For 3 years in a row, both for the fall and winter semester, I've been a student
 In October 2017, I became the Vice President of the [Computing Student's Society](http://css-mru.org/) from MRU, which is a club where we focus on bringing Computer Science and Computer Information Systems together through events, providing some mentorship and host networking events where students can get connected with employers in the industry.
 Since January 2018, I've been part of TEDxYYC's web and design team where I work on the website with the team leader and help out in other areas if possible. 
 
-In January, I also got a mentor who is helping me create my first VR game from scratch. Its also because of her that I decided to have this journal and keep track of my journal. 
+In January 2018, I also got a mentor who is helping me create my first VR game from scratch. It's also because of her that I decided to have this journal and keep track of my progress. 
 
 
-I hope its obvious by now that I like to keep myself busy. I can be a little lazy sometimes, but when I have things to do I am determined to get them done on time so I can have free time to either review/perfect what I did, or do something fun with friends. 
+
+I hope its obvious by now that I like to keep myself busy. When I'm not at Mount Royal doing school work or doing VP things, volunteering with TED, attending a networking event or studying, I like to keep myself active or try new things. I do like to be a little lazy sometimes, but when I have things to do I am determined to get them done ahead of time so I can have free time to either review/perfect what I did, or ... well, be lazy! 
