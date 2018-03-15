@@ -13,4 +13,4 @@ Since January 2018, I've been part of TEDxYYC's web and design team where I work
 In January, I also got a mentor who is helping me create my first VR game from scratch. Its also because of her that I decided to have this journal and keep track of my journal. 
 
 
-I definitely like to keep myself busy. I can be a little lazy sometimes, but when I have things to do I am determined to get them done on time so I can have free time to either review and perfect what I did, or just chill out. 
+I hope its obvious by now that I like to keep myself busy. I can be a little lazy sometimes, but when I have things to do I am determined to get them done on time so I can have free time to either review/perfect what I did, or do something fun with friends. 
